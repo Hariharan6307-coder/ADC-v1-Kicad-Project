@@ -1013,6 +1013,334 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "adc_symbols:PCM1808"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PCM1808_0_1"
+				(rectangle
+					(start -6.35 10.16)
+					(end 6.35 -10.16)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "PCM1808_1_1"
+				(pin passive line
+					(at -8.89 7.62 0)
+					(length 2.54)
+					(name "VREF"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -8.89 5.08 0)
+					(length 2.54)
+					(name "AGND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -8.89 2.54 0)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -8.89 0 0)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -8.89 -2.54 0)
+					(length 2.54)
+					(name "DGND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -8.89 -5.08 0)
+					(length 2.54)
+					(name "SCKI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -8.89 -7.62 0)
+					(length 2.54)
+					(name "LRCK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 8.89 -7.62 180)
+					(length 2.54)
+					(name "BCK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 8.89 -5.08 180)
+					(length 2.54)
+					(name "DOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 8.89 -2.54 180)
+					(length 2.54)
+					(name "MD0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 8.89 0 180)
+					(length 2.54)
+					(name "MD1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 8.89 2.54 180)
+					(length 2.54)
+					(name "FMT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 8.89 5.08 180)
+					(length 2.54)
+					(name "VINL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 8.89 7.62 180)
+					(length 2.54)
+					(name "VINR"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+3V3"
 			(power global)
 			(pin_numbers
@@ -1468,7 +1796,7 @@
 		(uuid "bc1dd337-9ab7-42db-b7eb-e03b7d7b8a0d")
 	)
 	(junction
-		(at 135.89 91.44)
+		(at 36.83 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c19b5e4a-f350-41c3-b386-4e76aba8b0c9")
@@ -1529,7 +1857,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 91.44) (xy 146.05 100.33)
+			(xy 46.99 97.79) (xy 46.99 106.68)
 		)
 		(stroke
 			(width 0)
@@ -1639,7 +1967,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 107.95) (xy 165.1 107.95)
+			(xy 54.61 114.3) (xy 66.04 114.3)
 		)
 		(stroke
 			(width 0)
@@ -1729,7 +2057,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 115.57) (xy 146.05 118.11)
+			(xy 46.99 121.92) (xy 46.99 124.46)
 		)
 		(stroke
 			(width 0)
@@ -1779,7 +2107,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 100.33) (xy 125.73 91.44)
+			(xy 26.67 106.68) (xy 26.67 97.79)
 		)
 		(stroke
 			(width 0)
@@ -1849,7 +2177,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 91.44) (xy 146.05 91.44)
+			(xy 36.83 97.79) (xy 46.99 97.79)
 		)
 		(stroke
 			(width 0)
@@ -1859,7 +2187,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 107.95) (xy 125.73 118.11)
+			(xy 26.67 114.3) (xy 26.67 124.46)
 		)
 		(stroke
 			(width 0)
@@ -1929,7 +2257,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 91.44) (xy 135.89 91.44)
+			(xy 26.67 97.79) (xy 36.83 97.79)
 		)
 		(stroke
 			(width 0)
@@ -2169,7 +2497,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 86.36) (xy 135.89 91.44)
+			(xy 36.83 92.71) (xy 36.83 97.79)
 		)
 		(stroke
 			(width 0)
@@ -2249,7 +2577,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 91.44) (xy 135.89 107.95)
+			(xy 36.83 97.79) (xy 36.83 114.3)
 		)
 		(stroke
 			(width 0)
@@ -2279,7 +2607,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 107.95) (xy 138.43 107.95)
+			(xy 36.83 114.3) (xy 39.37 114.3)
 		)
 		(stroke
 			(width 0)
@@ -2478,7 +2806,7 @@
 		(uuid "1826e970-e3ae-45fa-a900-098d99aab66e")
 	)
 	(label "+3V3_D"
-		(at 135.89 86.36 0)
+		(at 36.83 92.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2558,7 +2886,7 @@
 		(uuid "b9fdd0fe-f7a6-4a5f-acc8-a535dc846311")
 	)
 	(label "MCLK"
-		(at 165.1 107.95 0)
+		(at 66.04 114.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2579,7 +2907,7 @@
 	)
 	(symbol
 		(lib_id "Oscillator:TXC-7C")
-		(at 146.05 107.95 0)
+		(at 46.99 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2590,7 +2918,7 @@
 		(fields_autoplaced yes)
 		(uuid "0a7260b8-01d2-4467-ac63-34ff9e69d00f")
 		(property "Reference" "X1"
-			(at 156.21 101.5298 0)
+			(at 57.15 107.8798 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2600,7 +2928,7 @@
 			)
 		)
 		(property "Value" "TXC-7C"
-			(at 156.21 104.0698 0)
+			(at 57.15 110.4198 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2610,7 +2938,7 @@
 			)
 		)
 		(property "Footprint" "Oscillator:Oscillator_SMD_TXC_7C-4Pin_5.0x3.2mm"
-			(at 163.83 116.84 0)
+			(at 64.77 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2621,7 +2949,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.txccorp.com/download/products/osc/7C_o.pdf"
-			(at 143.51 107.95 0)
+			(at 44.45 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2632,7 +2960,7 @@
 			)
 		)
 		(property "Description" "CMOS SMD Crystal Clock Oscillator, TXC"
-			(at 146.05 107.95 0)
+			(at 46.99 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2665,7 +2993,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 146.05 118.11 0)
+		(at 46.99 124.46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2676,7 +3004,7 @@
 		(fields_autoplaced yes)
 		(uuid "15d1bab1-acdd-49a1-bad5-3ea77e716e89")
 		(property "Reference" "#PWR018"
-			(at 146.05 124.46 0)
+			(at 46.99 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2687,7 +3015,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 146.05 123.19 0)
+			(at 46.99 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2697,7 +3025,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 146.05 118.11 0)
+			(at 46.99 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2708,7 +3036,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 146.05 118.11 0)
+			(at 46.99 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2719,7 +3047,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 146.05 118.11 0)
+			(at 46.99 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3941,7 +4269,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 125.73 104.14 0)
+		(at 26.67 110.49 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3952,7 +4280,7 @@
 		(fields_autoplaced yes)
 		(uuid "5b7ba04b-de7e-4dab-9c3e-5b250b74b608")
 		(property "Reference" "C_osc"
-			(at 129.54 102.8699 0)
+			(at 30.48 109.2199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3963,7 +4291,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 129.54 105.4099 0)
+			(at 30.48 111.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3974,7 +4302,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 126.6952 107.95 0)
+			(at 27.6352 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3985,7 +4313,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 125.73 104.14 0)
+			(at 26.67 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3996,7 +4324,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 125.73 104.14 0)
+			(at 26.67 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4254,6 +4582,121 @@
 			(project "PCM1808"
 				(path "/0cc14470-b342-469c-b195-9d095971fed6"
 					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "adc_symbols:PCM1808")
+		(at 130.81 128.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7eb2c0a5-08dc-4d59-bb8f-76ca91a906d3")
+		(property "Reference" "U2"
+			(at 130.81 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PCM1808PWR"
+			(at 130.81 140.208 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 130.81 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 130.81 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "71e6b0e8-1757-441f-b22d-51dc912774f1")
+		)
+		(pin "1"
+			(uuid "629fcf6e-78a6-4f8d-9e61-e66a6f1f9e34")
+		)
+		(pin "6"
+			(uuid "197a0002-84a2-44ec-bb82-a6c6206921ae")
+		)
+		(pin "12"
+			(uuid "9ae918b6-36d7-42d3-bfa6-eab41cf7100d")
+		)
+		(pin "5"
+			(uuid "0d872d2e-ae7a-464c-baa4-307b05e726d3")
+		)
+		(pin "9"
+			(uuid "638a4146-58a3-4521-8486-21c1f1dc6f70")
+		)
+		(pin "2"
+			(uuid "9c239d09-ac1a-439d-8434-b32a8a22ce3b")
+		)
+		(pin "10"
+			(uuid "81678766-f6ee-4bc5-a671-c44aab9de526")
+		)
+		(pin "7"
+			(uuid "1f261e70-742f-4f50-afe1-b856f28c2675")
+		)
+		(pin "4"
+			(uuid "cb1acf3a-97fb-4e03-bdb1-7089d3067c23")
+		)
+		(pin "11"
+			(uuid "b4dcc377-22c8-41eb-8a72-cd94ca47c38f")
+		)
+		(pin "8"
+			(uuid "7f2fa1f7-85fe-4d13-94cf-3eaaeed44e93")
+		)
+		(pin "13"
+			(uuid "62c50aa2-c99f-4b77-829d-cbd8ca29b0aa")
+		)
+		(pin "14"
+			(uuid "bf84c6d1-4f59-47ac-a10a-2f02ac821630")
+		)
+		(instances
+			(project "PCM1808"
+				(path "/0cc14470-b342-469c-b195-9d095971fed6"
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -4667,7 +5110,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 125.73 118.11 0)
+		(at 26.67 124.46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4678,7 +5121,7 @@
 		(fields_autoplaced yes)
 		(uuid "9e0fd38a-4e49-4abe-b0f3-9b9e2b921c05")
 		(property "Reference" "#PWR019"
-			(at 125.73 124.46 0)
+			(at 26.67 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4689,7 +5132,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 125.73 123.19 0)
+			(at 26.67 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4699,7 +5142,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 125.73 118.11 0)
+			(at 26.67 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4710,7 +5153,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 125.73 118.11 0)
+			(at 26.67 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4721,7 +5164,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 125.73 118.11 0)
+			(at 26.67 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
