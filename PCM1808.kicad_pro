@@ -28,7 +28,12 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "lib_symbol_mismatch|1320800|520700|ac5e6b5f-0d77-4b74-a241-62acff890119|00000000-0000-0000-0000-000000000000|||",
+        ""
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -416,7 +421,7 @@
         "uuid": "0cc14470-b342-469c-b195-9d095971fed6"
       }
     ],
-    "used_designators": "#FLG1-4,J1,R1,U1-2,Y1,FB1-2,#PWR1-24,C1-15,D1",
+    "used_designators": "J_PWR1,J_IN1,C_vref1,C_vdd1,J_I2S1,C_vcc1,R_EN1,C_osc1,C1-15,C_inR1,FB1-2,#PWR1-24,Y1,R1,J1,C_inL1,#FLG1-4,D1,U1-2,C_Ivcc1,C_Ivdd1",
     "variants": []
   },
   "sheets": [

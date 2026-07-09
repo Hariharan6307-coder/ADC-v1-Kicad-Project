@@ -4432,7 +4432,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "26621991-40b9-4d26-9739-0156a0799a63")
-		(property "Reference" "C_vcc"
+		(property "Reference" "C_vcc1"
 			(at 187.96 110.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4496,7 +4496,7 @@
 		(instances
 			(project "PCM1808"
 				(path "/0cc14470-b342-469c-b195-9d095971fed6"
-					(reference "C_vcc")
+					(reference "C_vcc1")
 					(unit 1)
 				)
 			)
@@ -4670,7 +4670,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "299137f9-e905-4aea-b2ed-296c52bafa9b")
-		(property "Reference" "C_Ivdd"
+		(property "Reference" "C_Ivdd1"
 			(at 231.14 109.2199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4734,7 +4734,7 @@
 		(instances
 			(project "PCM1808"
 				(path "/0cc14470-b342-469c-b195-9d095971fed6"
-					(reference "C_Ivdd")
+					(reference "C_Ivdd1")
 					(unit 1)
 				)
 			)
@@ -5232,7 +5232,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "42e22b42-b732-4350-9747-838605e0bdee")
-		(property "Reference" "R_EN"
+		(property "Reference" "R_EN1"
 			(at 109.22 43.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5296,7 +5296,7 @@
 		(instances
 			(project "PCM1808"
 				(path "/0cc14470-b342-469c-b195-9d095971fed6"
-					(reference "R_EN")
+					(reference "R_EN1")
 					(unit 1)
 				)
 			)
@@ -5630,7 +5630,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5b7ba04b-de7e-4dab-9c3e-5b250b74b608")
-		(property "Reference" "C_osc"
+		(property "Reference" "C_osc1"
 			(at 34.29 88.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5694,7 +5694,7 @@
 		(instances
 			(project "PCM1808"
 				(path "/0cc14470-b342-469c-b195-9d095971fed6"
-					(reference "C_osc")
+					(reference "C_osc1")
 					(unit 1)
 				)
 			)
@@ -5712,7 +5712,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "65dfc9e5-8c25-4256-be2c-3ee4535b2d2e")
-		(property "Reference" "J_PWR"
+		(property "Reference" "J_PWR1"
 			(at 37.465 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5774,7 +5774,7 @@
 		(instances
 			(project "PCM1808"
 				(path "/0cc14470-b342-469c-b195-9d095971fed6"
-					(reference "J_PWR")
+					(reference "J_PWR1")
 					(unit 1)
 				)
 			)
@@ -7029,7 +7029,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ad8c2e26-d780-42eb-b695-ed57a5dd5a71")
-		(property "Reference" "J_IN"
+		(property "Reference" "J_IN1"
 			(at 37.465 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7097,7 +7097,7 @@
 		(instances
 			(project "PCM1808"
 				(path "/0cc14470-b342-469c-b195-9d095971fed6"
-					(reference "J_IN")
+					(reference "J_IN1")
 					(unit 1)
 				)
 			)
@@ -7115,7 +7115,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "add66309-bad5-4c6c-b61d-96134aba462b")
-		(property "Reference" "C_vdd"
+		(property "Reference" "C_vdd1"
 			(at 217.17 109.2199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7179,7 +7179,7 @@
 		(instances
 			(project "PCM1808"
 				(path "/0cc14470-b342-469c-b195-9d095971fed6"
-					(reference "C_vdd")
+					(reference "C_vdd1")
 					(unit 1)
 				)
 			)
@@ -7277,7 +7277,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b451441b-a434-476c-a95e-59e5b48beda2")
-		(property "Reference" "C_inR"
+		(property "Reference" "C_inR1"
 			(at 242.57 132.08 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7339,7 +7339,7 @@
 		(instances
 			(project "PCM1808"
 				(path "/0cc14470-b342-469c-b195-9d095971fed6"
-					(reference "C_inR")
+					(reference "C_inR1")
 					(unit 1)
 				)
 			)
@@ -7515,7 +7515,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c0649213-366a-4bc1-81fa-d6bae6665595")
-		(property "Reference" "C_Ivcc"
+		(property "Reference" "C_Ivcc1"
 			(at 201.93 110.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7579,7 +7579,7 @@
 		(instances
 			(project "PCM1808"
 				(path "/0cc14470-b342-469c-b195-9d095971fed6"
-					(reference "C_Ivcc")
+					(reference "C_Ivcc1")
 					(unit 1)
 				)
 			)
@@ -7597,7 +7597,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c2355850-e98e-44d8-b9c4-6c6a46569b80")
-		(property "Reference" "C_vref"
+		(property "Reference" "C_vref1"
 			(at 248.92 109.2199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7661,7 +7661,7 @@
 		(instances
 			(project "PCM1808"
 				(path "/0cc14470-b342-469c-b195-9d095971fed6"
-					(reference "C_vref")
+					(reference "C_vref1")
 					(unit 1)
 				)
 			)
@@ -7757,7 +7757,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cace974f-16dc-4eab-953e-37cb9452e94b")
-		(property "Reference" "C_inL"
+		(property "Reference" "C_inL1"
 			(at 198.12 132.08 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7819,7 +7819,7 @@
 		(instances
 			(project "PCM1808"
 				(path "/0cc14470-b342-469c-b195-9d095971fed6"
-					(reference "C_inL")
+					(reference "C_inL1")
 					(unit 1)
 				)
 			)
@@ -8545,7 +8545,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fe666c68-39c9-4200-9a51-24bc22ed3276")
-		(property "Reference" "J_I2S"
+		(property "Reference" "J_I2S1"
 			(at 37.465 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8613,7 +8613,7 @@
 		(instances
 			(project "PCM1808"
 				(path "/0cc14470-b342-469c-b195-9d095971fed6"
-					(reference "J_I2S")
+					(reference "J_I2S1")
 					(unit 1)
 				)
 			)
